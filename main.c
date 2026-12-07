@@ -30,6 +30,7 @@ int main(void)
         {22, "山本弘",   21, 55}
     };
  
+   
     int idx;
     if (scanf("%d", &idx) != 1) return 0;
  
